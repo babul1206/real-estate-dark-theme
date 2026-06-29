@@ -1,0 +1,8 @@
+{
+  "name": "Remix: LUX AI Real Estate",
+  "description": "An AI-powered luxury real estate marketplace, portfolio manager, and admin dashboard featuring custom curations, AI suggestions, virtual tour modules, and interactive assistant tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
